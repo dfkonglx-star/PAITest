@@ -1,0 +1,8 @@
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
